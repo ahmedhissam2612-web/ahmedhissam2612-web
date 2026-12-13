@@ -1,3 +1,5 @@
+
+
 <!-- Header Wave Banner -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:023E8A,50:0077B6,100:00B4D8&height=130&section=header" />
 
@@ -6,9 +8,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=00B4D8&center=true&vCenter=true&repeat=false&width=750&lines=Hi+there%2C+I'm+Ahmed+Abou+Elazm+%F0%9F%91%8B" alt="Greeting" />
 </div>
 
-<p align="center">
-  <b>Computer Science & AI Undergraduate | Full-Stack & Computer Vision Developer | Aspiring AI Engineer in Aviation & Aerospace</b>
-</p>
 
 <!-- Social Links -->
 <p align="center">
@@ -57,3 +56,51 @@ primary_focus:
 career_vision: Engineering AI-driven autonomous & intelligent systems for Aviation & Aerospace
 currently_exploring: Deep Learning Architectures, Computer Networks, Scalable Software Design
 availability: Open for Summer Internships, AI/ML Research, & Software Engineering Roles
+
+```
+
+---
+
+### 🎯 Core Engineering Domains
+
+| Domain | Key Capabilities & Workflow |
+| --- | --- |
+| **🤖 AI & Computer Vision** | Designing real-time object/face detection models (**TensorFlow / MobileNetV2**), document perspective transformation, and image processing pipelines (**OpenCV**). |
+| **🌐 Full-Stack Architecture** | Building end-to-end web platforms with **Django** REST APIs, **Next.js** frontends, relational **PostgreSQL** databases, and multi-container **Docker** setups. |
+| **🐧 Linux & Systems Engineering** | Automating OS-level tasks, text processing, and user permission management across **Ubuntu & Kali Linux** using **Bash, Python, C, C++, and Java**. |
+
+---
+
+### 🛠️ Technical Stack
+
+| Category | Technologies & Tools |
+| --- | --- |
+| **Languages** |        |
+| **AI & Data Science** |       |
+| **Web & Databases** |    |
+| **DevOps & OS** |     |
+| **Design & Prototyping** |   |
+
+---
+
+### 🚀 Featured Engineering Projects
+
+| Project | Domain | Tech Stack | Key Highlights |
+| --- | --- | --- | --- |
+| **🍔 [Food City (`akl`)**](https://www.google.com/search?q=https://github.com/ahmedhissam2612-web/akl) | Full-Stack Web | `Django` `Next.js` `PostgreSQL 17` `Docker` | End-to-end local food discovery & ordering platform orchestrated with Docker Compose. |
+| **📄 [CamScanner Pro v3.0**](https://www.google.com/search?q=https://github.com/ahmedhissam2612-web/camScanner-pro-3) | Computer Vision | `Python` `OpenCV` `Tkinter` `ReportLab` | Desktop document scanner featuring edge detection, perspective warp, filters, and PDF export. |
+| **🐧 [OS & Shell Automation**](https://www.google.com/search?q=https://github.com/ahmedhissam2612-web/OS_Project) | Systems & Linux | `Bash` `Python` `C` `C++` `Java` | Multi-language execution suite for automated text processing and Linux user/permission control. |
+| **👁️ Object & Face Detection GUI** | Deep Learning | `TensorFlow` `MobileNetV2` `OpenCV` `Tkinter` | Real-time desktop vision app combining Haar Cascades and MobileNetV2 for live camera inference. |
+| **🗄️ Travel Booking DB System** | Database Design | `SQL` `ERD` `Relational Algebra` | Normalized relational schema backed by Entity-Relationship modeling and 11+ analytical queries. |
+
+---
+
+### 🏆 Certifications & Credentials
+
+* 🎓 **AI Ambassadors Program (10th Cohort):** Completed both **Beginner & Advanced** tracks *(National Telecommunication Institute - NTI & Engineers for Sustainable Egypt)*.
+* 🤖 **Generative AI Specialization:** Certified by the Information Technology Institute (**ITI - Mahara-Tech**).
+* 📜 **6+ Verified Coursera Certificates:** Specialized coursework in Programming, Data Structures, Databases, and Artificial Intelligence.
+
+---
+
+### 📊 GitHub Analytics
