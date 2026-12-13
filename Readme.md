@@ -1,7 +1,16 @@
+<!-- Header Wave Banner -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:023E8A,50:0077B6,100:00B4D8&height=130&section=header" />
+
+<!-- Fixed Greeting -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=00B4D8&center=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+Ahmed+Abou+Elazm+%F0%9F%91%8B;CS+%26+AI+Undergraduate+Student;AI+%26+Full-Stack+Developer;Aspiring+AI+Engineer+in+Aviation+%26+Aerospace" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=00B4D8&center=true&vCenter=true&repeat=false&width=750&lines=Hi+there%2C+I'm+Ahmed+Abou+Elazm+%F0%9F%91%8B" alt="Greeting" />
 </div>
 
+<p align="center">
+  <b>CS & AI Undergraduate Student | AI & Full-Stack Developer | Aspiring AI Engineer in Aviation & Aerospace</b>
+</p>
+
+<!-- Social Links & Profile Views -->
 <p align="center">
   <a href="https://www.linkedin.com/in/ahmed-abou-elazm-b24a4235b" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
@@ -26,20 +35,27 @@
   </a>
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ahmedhissam2612-web&label=Profile%20Views&color=00B4D8&style=flat-square" alt="Profile Views" />
+</p>
+
 ---
 
 ### 👨‍💻 About Me
 
-I am **Ahmed Hossam Abdel Samie (Ahmed Abou Elazm)**, a 3rd-year **Computer Science & Artificial Intelligence** undergraduate student at **King Salman International University (KSIU)** in Egypt. 
+I am **Ahmed Hossam Abdel Samie (Ahmed Abou Elazm)**, a 3rd-year **Computer Science & Artificial Intelligence** undergraduate student at **King Salman International University (KSIU)** in Egypt.
 
 - 🔭 **Currently working on:** Full-stack web platforms, Computer Vision desktop apps, and Linux automation scripts.
 - 🎯 **Career Goal:** Applying **Artificial Intelligence & Deep Learning** in the **Aviation and Aerospace** industry.
 - 🌱 **Currently learning:** Deep Learning, Computer Networks, and Advanced Software Engineering.
 - 💼 **Open to:** Summer Internships, AI/ML Roles, and Full-Stack Development opportunities.
+- ⚡ **Fun fact:** Big fan of classic cinema (*The Godfather*) and exploring coastal & desert landscapes!
 
 ---
 
 ### 🛠️ Tech Stack & Tools
+
+<div align="center">
 
 #### **Languages**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -71,14 +87,30 @@ I am **Ahmed Hossam Abdel Samie (Ahmed Abou Elazm)**, a 3rd-year **Computer Scie
 ![Adobe Illustrator](https://img.shields.io/badge/Adobe%20Illustrator-FF9A00?style=for-the-badge&logo=adobe%20illustrator&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
 
+</div>
+
 ---
 
 ### 🚀 Featured Projects
 
-- **🍔 Food City (`akl`):** A local food discovery and ordering platform built with **Django, Next.js, PostgreSQL 17, and Docker Compose**.
-- **📄 CamScanner Pro v3.0:** A desktop document scanning application powered by **Python, OpenCV, Tkinter, and ReportLab**.
-- **👁️ Universal Object & Face Detection GUI:** A real-time computer vision app integrating **TensorFlow (MobileNetV2), OpenCV Haar Cascades, and Tkinter**.
-- **🐧 Multi-Language OS & Shell Scripting (`OS_Project`):** Linux automation, text processing, and user permissions management using **Bash, Python, C, C++, and Java**.
+<div align="center">
+  <a href="https://github.com/ahmedhissam2612-web/akl">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ahmedhissam2612-web&repo=akl&theme=tokyonight&hide_border=true" />
+  </a>
+  <a href="https://github.com/ahmedhissam2612-web/camScanner-pro-3">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ahmedhissam2612-web&repo=camScanner-pro-3&theme=tokyonight&hide_border=true" />
+  </a>
+  <a href="https://github.com/ahmedhissam2612-web/OS_Project">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ahmedhissam2612-web&repo=OS_Project&theme=tokyonight&hide_border=true" />
+  </a>
+</div>
+
+<br/>
+
+- **🍔 [Food City (`akl`)](https://github.com/ahmedhissam2612-web/akl):** Local food discovery and ordering platform built with **Django, Next.js, PostgreSQL 17, and Docker Compose**.
+- **📄 [CamScanner Pro v3.0 (`camScanner-pro-3`)](https://github.com/ahmedhissam2612-web/camScanner-pro-3):** Desktop document scanning application powered by **Python, OpenCV, Tkinter, and ReportLab**.
+- **🐧 [Multi-Language OS & Shell Scripting (`OS_Project`)](https://github.com/ahmedhissam2612-web/OS_Project):** Linux automation, text processing, and user permissions management using **Bash, Python, C, C++, and Java**.
+- **👁️ Universal Object & Face Detection GUI:** Real-time computer vision app integrating **TensorFlow (MobileNetV2), OpenCV Haar Cascades, and Tkinter**.
 - **🗄️ Travel Booking Database System:** Complete relational database design with ERD, Relational Algebra, and complex **SQL** queries.
 
 ---
@@ -91,7 +123,7 @@ I am **Ahmed Hossam Abdel Samie (Ahmed Abou Elazm)**, a 3rd-year **Computer Scie
 
 ---
 
-### 📊 GitHub Analytics
+### 📊 GitHub Analytics & Activity
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=ahmedhissam2612-web&show_icons=true&theme=tokyonight&hide_border=true" />
@@ -101,3 +133,10 @@ I am **Ahmed Hossam Abdel Samie (Ahmed Abou Elazm)**, a 3rd-year **Computer Scie
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=ahmedhissam2612-web&theme=tokyonight&hide_border=true" />
 </div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ahmedhissam2612-web&theme=tokyo-night&hide_border=true" />
+</div>
+
+<!-- Footer Wave Banner -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,50:0077B6,100:023E8A&height=100&section=footer" />
