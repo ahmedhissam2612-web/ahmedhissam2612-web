@@ -10,7 +10,7 @@
   <b>CS & AI Undergraduate Student | AI & Full-Stack Developer | Aspiring AI Engineer in Aviation & Aerospace</b>
 </p>
 
-<!-- Social Links & Profile Views -->
+<!-- Social Links -->
 <p align="center">
   <a href="https://www.linkedin.com/in/ahmed-abou-elazm-b24a4235b" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
@@ -50,6 +50,14 @@ I am **Ahmed Hossam Abdel Samie (Ahmed Abou Elazm)**, a 3rd-year **Computer Scie
 - 🌱 **Currently learning:** Deep Learning, Computer Networks, and Advanced Software Engineering.
 - 💼 **Open to:** Summer Internships, AI/ML Roles, and Full-Stack Development opportunities.
 - ⚡ **Fun fact:** Big fan of classic cinema (*The Godfather*) and exploring coastal & desert landscapes!
+
+---
+
+### 🎯 Core Focus Areas
+
+| 🤖 AI & Computer Vision | 🌐 Full-Stack Development | 🐧 Systems & Databases |
+| :--- | :--- | :--- |
+| Building real-time object/face detection & image processing pipelines using **TensorFlow** & **OpenCV**. | Developing scalable web apps using **Django**, **Next.js**, **PostgreSQL**, and **Docker**. | Writing multi-language automation scripts on **Ubuntu/Kali Linux** & designing relational **SQL** schemas. |
 
 ---
 
@@ -93,25 +101,13 @@ I am **Ahmed Hossam Abdel Samie (Ahmed Abou Elazm)**, a 3rd-year **Computer Scie
 
 ### 🚀 Featured Projects
 
-<div align="center">
-  <a href="https://github.com/ahmedhissam2612-web/akl">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ahmedhissam2612-web&repo=akl&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/ahmedhissam2612-web/camScanner-pro-3">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ahmedhissam2612-web&repo=camScanner-pro-3&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/ahmedhissam2612-web/OS_Project">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ahmedhissam2612-web&repo=OS_Project&theme=tokyonight&hide_border=true" />
-  </a>
-</div>
-
-<br/>
-
-- **🍔 [Food City (`akl`)](https://github.com/ahmedhissam2612-web/akl):** Local food discovery and ordering platform built with **Django, Next.js, PostgreSQL 17, and Docker Compose**.
-- **📄 [CamScanner Pro v3.0 (`camScanner-pro-3`)](https://github.com/ahmedhissam2612-web/camScanner-pro-3):** Desktop document scanning application powered by **Python, OpenCV, Tkinter, and ReportLab**.
-- **🐧 [Multi-Language OS & Shell Scripting (`OS_Project`)](https://github.com/ahmedhissam2612-web/OS_Project):** Linux automation, text processing, and user permissions management using **Bash, Python, C, C++, and Java**.
-- **👁️ Universal Object & Face Detection GUI:** Real-time computer vision app integrating **TensorFlow (MobileNetV2), OpenCV Haar Cascades, and Tkinter**.
-- **🗄️ Travel Booking Database System:** Complete relational database design with ERD, Relational Algebra, and complex **SQL** queries.
+| Project | Tech Stack | Description |
+| :--- | :--- | :--- |
+| **🍔 [Food City (`akl`)](https://github.com/ahmedhissam2612-web/akl)** | `Django` `Next.js` `PostgreSQL` `Docker` | Local food discovery and ordering platform containerized with Docker Compose. |
+| **📄 [CamScanner Pro v3.0](https://github.com/ahmedhissam2612-web/camScanner-pro-3)** | `Python` `OpenCV` `Tkinter` `ReportLab` | Desktop document scanner with perspective correction, filters, and PDF export. |
+| **🐧 [OS & Shell Scripting](https://github.com/ahmedhissam2612-web/OS_Project)** | `Bash` `Python` `C` `C++` `Java` | Multi-language Linux automation, text processing, and user permission management. |
+| **👁️ Universal Object & Face Detection** | `TensorFlow` `MobileNetV2` `OpenCV` | Real-time GUI computer vision app supporting live camera feed detection. |
+| **🗄️ Travel Booking Database System** | `SQL` `ERD` `Relational Algebra` | Complete relational schema design with 11+ complex queries and algebraic mapping. |
 
 ---
 
@@ -124,6 +120,12 @@ I am **Ahmed Hossam Abdel Samie (Ahmed Abou Elazm)**, a 3rd-year **Computer Scie
 ---
 
 ### 📊 GitHub Analytics & Activity
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=ahmedhissam2612-web&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1" />
+</div>
+
+<br/>
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=ahmedhissam2612-web&show_icons=true&theme=tokyonight&hide_border=true" />
